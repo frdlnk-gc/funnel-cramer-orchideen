@@ -1,0 +1,152 @@
+{
+ "firma": "Cramer Gärtnerei & Orchideenzucht",
+ "stelle": "Gärtner im Zierpflanzenbau (m/w/d)",
+ "ort": "Bischofswiesen",
+ "plz": "83483",
+ "branche": "gartencenter",
+ "stelle_id": 1536,
+ "farbe_primary": "#1E7A0E",
+ "farbe_secondary": "#24C400",
+ "region_badge": "Bischofswiesen & Umgebung",
+ "benefit_top": "Urlaubs- & Weihnachtsgeld",
+ "benefits": [
+  "Urlaubsgeld & Weihnachtsgeld",
+  "Wohnraum-Angebot (kostenlos oder entgeltlich)",
+  "Leistungsgerechte Bezahlung",
+  "Steuerfreie Sachbezugs-Gutscheine",
+  "Weiterbildungsmöglichkeiten",
+  "Flache Hierarchien & freundliches Arbeitsklima",
+  "Ermäßigte Preise für Pflanzen und Gartenprodukte"
+ ],
+ "aufgaben": [
+  "Produktion und Anzucht unserer Pflanzen – vom Saatgut bzw. Steckling bis zur blühenden Pflanze",
+  "Pflege unserer Beet- und Balkonpflanzen, Stauden und Orchideen",
+  "Verkauf und Beratung unserer Kundinnen und Kunden",
+  "Dienstleistungen im grünen Bereich (z. B. Überwinterung, Gartenpflege, Grabpflege und Neuanlage)"
+ ],
+ "anforderung": "Du hast eine abgeschlossene Ausbildung im Zierpflanzenbau, in der Staudengärtnerei oder im GaLaBau – Berufserfahrung ist herzlich willkommen, aber kein Muss. Du bringst Motivation, Teamfähigkeit, Flexibilität und körperliche Belastbarkeit mit und hast den Führerschein Klasse B/BE.",
+ "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
+ "fachrichtungen": [
+  {
+   "label": "Zierpflanzenbau",
+   "icon": "🌸",
+   "qualifikationen": [
+    {
+     "label": "Ausgelernt mit Berufserfahrung",
+     "icon": "🎓"
+    },
+    {
+     "label": "Frisch ausgelernt",
+     "icon": "🌱"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    }
+   ]
+  },
+  {
+   "label": "Staudengärtnerei",
+   "icon": "🌱",
+   "qualifikationen": [
+    {
+     "label": "Ausgelernt mit Berufserfahrung",
+     "icon": "🎓"
+    },
+    {
+     "label": "Frisch ausgelernt",
+     "icon": "🌱"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    }
+   ]
+  },
+  {
+   "label": "Garten- & Landschaftsbau",
+   "icon": "🌿",
+   "qualifikationen": [
+    {
+     "label": "Ausgelernt mit Berufserfahrung",
+     "icon": "🎓"
+    },
+    {
+     "label": "Frisch ausgelernt",
+     "icon": "🌱"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    }
+   ]
+  },
+  {
+   "label": "Anderer Bereich",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Ausbildung in anderem Beruf",
+     "icon": "🎓"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, Klasse B + BE",
+   "icon": "🚙"
+  },
+  {
+   "label": "Ja, Klasse B",
+   "icon": "🚗"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "1947",
+    "label": "gegründet"
+   },
+   {
+    "zahl": "12",
+    "label": "Mitarbeitende"
+   }
+  ],
+  "text": "Die Cramer Gärtnerei & Orchideenzucht in Bischofswiesen produziert und pflegt Beet- und Balkonpflanzen, Stauden und Orchideen – mit eigenem Verkauf und Dienstleistungen im grünen Bereich. Ein Spezialgebiet sind die Orchideen."
+ },
+ "kunde_tab": "129 Cramer Gärtnerei",
+ "quelle": "https://cramer-orchideen.green-careers.de",
+ "logo": "logo.png",
+ "karte": {
+  "bild": "img/karte.jpg",
+  "label": "Bischofswiesen (83483)"
+ },
+ "hero_bild": "img/f7-gewaechshaus-berge-hero.jpg",
+ "bilder": [
+  "img/f1-team.jpg",
+  "img/f10-stiefmuetterchen.jpg",
+  "img/f3-verkaufsgewaechshaus.jpg",
+  "img/f4-primeln.jpg",
+  "img/f8-betrieb-berge.jpg",
+  "img/f5-jungpflanzen.jpg",
+  "img/f2-inhaber-laden.jpg",
+  "img/f6-anzucht.jpg",
+  "img/f9-winter-gewaechshaus.jpg"
+ ],
+ "video": {
+  "src": "img/video-orchideen.mp4",
+  "poster": "img/f3-verkaufsgewaechshaus.jpg"
+ },
+ "meta_geo": [
+  "Zum Steiner 9, 83483 Bischofswiesen"
+ ]
+}
